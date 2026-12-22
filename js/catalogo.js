@@ -1,8 +1,5 @@
-// NOVAX — Catálogo conectado a data/productos.json
 
-// Reemplaza este número por el WhatsApp del vendedor, con código de país.
-// Colombia: 57 + número de celular. No incluyas +, espacios ni guiones.
-const WHATSAPP_NUMBER = "573000000000";
+const WHATSAPP_NUMBER = "573146189101";
 
 const productGrid = document.querySelector("#product-grid");
 const categoryFilters = document.querySelector("#category-filters");
