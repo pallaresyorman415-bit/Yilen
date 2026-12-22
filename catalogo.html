@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="Explora nuestro catálogo intergaláctico de productos.">
+  <title>Catálogo | NOVAX</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/catalogo.css">
+</head>
+<body>
+  <div class="space-glow space-glow--one" aria-hidden="true"></div>
+  <div class="space-glow space-glow--two" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="NOVAX, ir al inicio">
+      <span class="brand-mark">✦</span>
+      <span>NOVA<span class="brand-accent">X</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a class="active" href="catalogo.html">Catálogo</a>
+    </nav>
+    <a class="header-contact" href="#catalogo">Explorar <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="simple-hero">
+      <span class="eyebrow">✦ EXPLORA NUESTRO UNIVERSO</span>
+      <h1>Encuentra algo <span>extraordinario.</span></h1>
+      <p>Descubre productos para todos tus gustos en un solo lugar.</p>
+    </section>
+
+    <section class="catalog-section" id="catalogo">
+      <div class="section-heading reveal">
+        <div>
+          <span class="eyebrow">NUESTRO UNIVERSO</span>
+          <h2>Explora el <span>catálogo</span></h2>
+          <p>Filtra los productos y encuentra tu próximo favorito.</p>
+        </div>
+        <div class="result-counter"><strong id="result-count">0</strong><span>productos disponibles</span></div>
+      </div>
+
+      <div class="filters-panel reveal">
+        <div class="search-filter">
+          <label class="filter-label" for="search-input">Buscar producto</label>
+          <div class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="search-input" type="search" placeholder="Escribe el nombre del producto..." autocomplete="off">
+            <button id="clear-search" type="button" aria-label="Limpiar búsqueda" hidden>×</button>
+          </div>
+        </div>
+        <div class="category-filter">
+          <span class="filter-label">Explorar por categoría</span>
+          <div class="category-buttons" id="category-filters" aria-label="Filtrar por categoría">
+            <button class="category-chip active" type="button" data-category="todas" aria-pressed="true">✦ Todos</button>
+            <button class="category-chip" type="button" data-category="tecnologia" aria-pressed="false">⌘ Tecnología</button>
+            <button class="category-chip" type="button" data-category="ropa" aria-pressed="false">◇ Ropa</button>
+            <button class="category-chip" type="button" data-category="accesorios" aria-pressed="false">✧ Accesorios</button>
+            <button class="category-chip" type="button" data-category="juguetes" aria-pressed="false">☆ Juguetes</button>
+            <button class="category-chip" type="button" data-category="arte" aria-pressed="false">▧ Arte</button>
+          </div>
+        </div>
+        <div class="price-filter">
+          <label class="filter-label" for="price-filter">Rango de precio</label>
+          <select id="price-filter">
+            <option value="todos">Todos los precios</option>
+            <option value="menor30">Menor a $30.000</option>
+            <option value="mayor100">Mayor a $100.000</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-grid" id="product-grid" aria-live="polite">
+        <div class="loading-state">Localizando productos en el universo…</div>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No encontramos productos en esta órbita. Prueba con otros filtros.</p>
+    </section>
+
+    <section class="catalog-cta reveal">
+      <div class="cta-star" aria-hidden="true">✦</div>
+      <span class="eyebrow">¿NO ENCUENTRAS LO QUE BUSCAS?</span>
+      <h2>El universo es enorme.<br><span>Pregúntanos.</span></h2>
+      <p>Contáctanos y te ayudaremos a encontrar el producto ideal para ti.</p>
+      <a class="primary-button" id="general-whatsapp" href="#" target="_blank" rel="noopener">Hablar por WhatsApp <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html"><span class="brand-mark">✦</span><span>NOVA<span class="brand-accent">X</span></span></a>
+    <p>Un universo de productos por descubrir.</p>
+    <span class="copyright">© <span id="year"></span> NOVAX. Todos los derechos reservados.</span>
+  </footer>
+
+  <script src="js/catalogo.js" defer></script>
+</body>
+</html>

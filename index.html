@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="js/index.js" defer></script>
+    <title>Novax</title>
+    <link rel="shortcut icon" href="assets/favicon.png" type="image/png">
+</head>
+<body>
+    <header>
+         <div class="container">
+            <p class="logo">Novax</p>
+         </div>
+    </header>
+    <section id="hero">
+
+        <div class="conteiner">
+            <h1>Todo lo que buscas, <br>en un solo universo.</h1>
+            <p>Descubre un universo de productos tecnológicos, accesorios, ropa y novedades seleccionadas para ti.</p>
+            <form action="catalogo.html">
+                <button>Explorar catalogo</button>
+            </form>
+        </div>
+    </section>
+    <section class="products-section" id="categorias-destacadas"> <!--id="categorias-destacadas"--> 
+        <div class="section-wrap products-inner">
+            <div class="section-heading reveal">
+                <p class="eyebrow">Categorias destacadas</p>
+                <h2>Descubre, explora y <span>sorpréndete</span></h2>
+                <p>Descubre nuestras principales secciones; tecnologia, ropa, accesorios, jugetes para niños, instrumentos musicales, materiales artisticos, implementos fitness, todo en una misma galaxia </p>
+            </div>
+            <div class="carousel reveal" aria-label="Carrusel de productos" aria-roledescription="carrusel">
+                <button class="carousel-control carousel-prev" type="button" aria-label="Producto anterior"><i class="fa-solid fa-chevron-left"aria-hidden="true"></i></button>
+                <div class="carousel-viewport">
+                    <div class="carousel-inner">
+                        <article class="carousel-item active" aria-label="1 de 7">
+                            <div class="product-media product-media--wax"><i class="fa-sharp fa-solid fa-headphones"></i><span class="product-number">01</span></div>
+                            <div class="product-info"><span class="product-category">TECNOLOGIA</span><h3>Vive el futuro</h3><p>Parlantes, fundas y smartwatchs, disfruta de lo que el futuro tiene para dar</p></div>
+                        </article>
+                        <article class="carousel-item" aria-label="2 de 7">
+                            <div class="product-media product-media--powder"><i class="fa-solid fa-shirt" aria-hidden="true"></i><span class="product-number">02</span></div>
+                            <div class="product-info"><span class="product-category">ROPA</span><h3>La elegancia primero</h3><p>Lleva un vestimenta adecuada a tu estilo y que te haga relucir</p></div>
+                        </article>
+                        <article class="carousel-item" aria-label="3 de 7">
+                            <div class="product-media product-media--beard"><i class="fa-solid fa-ring"></i><span class="product-number">03</span></div>
+                            <div class="product-info"><span class="product-category">ACCESORIOS</span><h3>Resaltan tu estilo</h3><p>Relojes, cadenas, gafas... te daran un toque original</p></div>
+                        </article>
+                        <article class="carousel-item" aria-label="4 de 7">
+                            <div class="product-media product-media--gel"><!--En ete punto se puede colocar imagenes en caso de quererlo--><i class="fa-solid fa-puzzle-piece"></i><span class="product-number">04</span></div>
+                            <div class="product-info"><span class="product-category">JUGETES</span><h3>Diversion par los pequeños</h3><p>Ya sean juegos de mesa, peluches o carros a control remoto, tenemos de todo tipo de regalos para tu pequeño</p></div>
+                        </article>
+                        <article class="carousel-item" aria-label="5 de 7">
+                            <div class="product-media product-media--cap"><i class="fa-solid fa-guitar"></i><span class="product-number">05</span></div>
+                            <div class="product-info"><span class="product-category">INSTRUMENTOS</span><h3>Una melodia calmante</h3><p>Ya sea que quieras aprender un nuevo hobbie o eres un musico de profesión, aqui tenemos lo que buscas</p></div>
+                        </article>
+                        <article class="carousel-item" aria-label="6 de 7">
+                            <div class="product-media product-media--glasses"><i class="fa-solid fa-palette"></i><span class="product-number">06</span></div>
+                            <div class="product-info"><span class="product-category">ARTE</span><h3>Deja salir a tu artista interior</h3><p>Ya sea que te guste pintar a lapiz, acuarelas, oleo, o incluso tinta china, aqui tenemos de todo</p></div>
+                        </article>
+                        <article class="carousel-item" aria-label="7 de 7">
+                            <div class="product-media product-media--perfume"><i class="fa-solid fa-dumbbell"></i><span class="product-number">07</span></div>
+                            <div class="product-info"><span class="product-category">FITNESS</span><h3>No te olvides de tu salud</h3><p>De que sirve la ropa si nuestro cuerpo no esta en la mejor condicion? por ello tambien traemos esta secion, para que cuides tu bienestar</p></div>
+                        </article>
+                    </div>
+                </div>
+                <button class="carousel-control carousel-next" type="button" aria-label="Producto siguiente"><i class="fa-solid fa-chevron-right"aria-hidden="true"></i></button>
+            </div>
+            <div class="carousel-footer">
+                <div class="carousel-dots" aria-label="Elegir producto"></div>
+                <span class="carousel-count"><strong class="current-slide">01</strong> / 07</span>
+            </div>
+            <form action="catalogo.html">
+                <button>Visita nuestra tienda</button>
+            </form>
+        </div>
+    </section>
+    <section id="envios">
+
+    </section>
+    <section id="elegirnos">
+        <div class="container">
+            <div class="img-container"></div>
+            <div class="texto">
+                <h2>¿Por que elegirnos?</h2>
+                <ul>
+                    <li><span>Variedad de productos</span><br>Encuentra diferentes soluciones tecnologicas, estilos de ropa y accesorios en un solo lugar</li>
+                    <li><span>Atención personalizada</span><br>Recibe asesoría humana, no usamos bots de inteligencia artificial</li>
+                    <li><span>Envios</span><br>Consula las opciones y condiciones de entrega disponibles</li>
+                    <li><span>Comunicacion directa</span><br>Resuelve tus dudas y consulta sobre los productos</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section id="descubre">
+        <div class="container">
+            <i class="fa-solid fa-star"></i>
+            <h2>Tu próximo descubrimiento te espera</h2>
+            <p>Explora nuestro catalogo y encuentra ese producto que te llama la atencion</p>
+            <form action="catalogo.html">
+                <button>Descubrir productos</button>
+            </form>
+        </div>
+    </section>
+    <section id="ubicaciones">
+        <i class="fa-solid fa-map-location-dot"></i>
+        <h2>Nuestro alcance</h2>
+        <p>A continuacion estan las ubicaciones a las que podemos enviar nuestros productos</p>
+        <div class="slider">
+            <ul>
+                <li>
+                    <img src="assets/paisaje1.jpg" alt="">
+                    <div class="texto-slider">
+                        <h3>Nombre de la imagen</h3>
+                    </div>
+                </li>
+                <li>
+                    <img src="assets/paisaje2.jpg" alt="">
+                    <div class="texto-slider">
+                        <h3>Nombre de la imagen</h3>
+                    </div>
+                </li>
+                <li>
+                    <img src="assets/paisaje3.jpg" alt="">
+                    <div class="texto-slider">
+                        <h3>Nombre de la imagen</h3>
+                    </div>
+                </li>
+                <li>
+                    <img src="assets/paisaje1.jpg" alt="">
+                    <div class="texto-slider">
+                        <h3>Nombre de la imagen</h3>
+                    </div>
+                </li>
+                <li>
+                    <img src="assets/paisaje2.jpg" alt="">
+                    <div class="texto-slider">
+                        <h3>Nombre de la imagen</h3>
+                    </div>
+                </li>
+                <li>
+                    <img src="assets/paisaje3.jpg" alt="">
+                    <div class="texto-slider">
+                        <h3>Nombre de la imagen</h3>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <footer>
+        <ul class="social-icon">
+            <li class="icon-elem">
+                <a href="" class="icon">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </li>
+            <li class="icon-elem">
+                <a href="" class="icon">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </li>
+            <li class="icon-elem">
+                <a href="" class="icon">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+            </li>
+        </ul>
+        <ul class="menu">
+            <li class="menu-elem"><a href="" class="menu-icon">Inicio</a></li>
+            <li class="menu-elem"><a href="" class="menu-icon">Equipo</a></li>
+            <li class="menu-elem"><a href="" class="menu-icon">Contacto</a></li>
+            <li class="menu-elem"><a href="" class="menu-icon">Catalogo</a></li>
+        </ul>
+        <p class="text">@2026 | Todos los derechos reservados </p>
+        <div class="container">
+            <p>&copy; Novax</p>
+        </div>
+    </footer>
+</body>
+</html>

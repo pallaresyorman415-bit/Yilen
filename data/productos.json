@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nombre": "Audífonos Nova Sound",
+    "categoria": "tecnologia",
+    "descripcion": "Sonido envolvente para acompañarte en cada aventura.",
+    "precio": 85000,
+    "imagen": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900&q=85"
+  },
+  {
+    "id": 2,
+    "nombre": "Camiseta Galactic",
+    "categoria": "ropa",
+    "descripcion": "Una prenda cómoda con estilo fuera de este mundo.",
+    "precio": 28000,
+    "imagen": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=900&q=85"
+  },
+  {
+    "id": 3,
+    "nombre": "Reloj inteligente Orbit",
+    "categoria": "tecnologia",
+    "descripcion": "Mantén tus actividades y notificaciones a la vista.",
+    "precio": 145000,
+    "imagen": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900&q=85"
+  },
+  {
+    "id": 4,
+    "nombre": "Gorra Astro",
+    "categoria": "accesorios",
+    "descripcion": "Un complemento sencillo para tu estilo diario.",
+    "precio": 25000,
+    "imagen": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=900&q=85"
+  },
+  {
+    "id": 5,
+    "nombre": "Figura explorador espacial",
+    "categoria": "juguetes",
+    "descripcion": "Un pequeño explorador para tu colección.",
+    "precio": 118000,
+    "imagen": "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=900&q=85"
+  },
+  {
+    "id": 6,
+    "nombre": "Lámina Universo",
+    "categoria": "arte",
+    "descripcion": "Dale un toque cósmico a tu espacio favorito.",
+    "precio": 22000,
+    "imagen": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=900&q=85"
+  },
+  {
+    "id": 7,
+    "nombre": "Teclado mecánico RGB",
+    "categoria": "tecnologia",
+    "descripcion": "Precisión y personalidad para tu escritorio.",
+    "precio": 185000,
+    "imagen": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=900&q=85"
+  },
+  {
+    "id": 8,
+    "nombre": "Pulsera constelación",
+    "categoria": "accesorios",
+    "descripcion": "Un detalle discreto inspirado en las estrellas.",
+    "precio": 18000,
+    "imagen": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=900&q=85"
+  }
+]
