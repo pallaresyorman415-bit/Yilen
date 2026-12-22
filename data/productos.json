@@ -62,5 +62,21 @@
     "descripcion": "Un detalle discreto inspirado en las estrellas.",
     "precio": 18000,
     "imagen": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=900&q=85"
+  },
+  {
+    "id": 9,
+    "nombre": "Flores",
+    "categoria": "arte",
+    "descripcion": "Flores para regalar a tu amorio",
+    "precio": 20000,
+    "imagen": "https://www.postposmo.com/wp-content/uploads/2025/03/tipos-de-flores-3.jpg"
+  },
+  {
+    "id": 10,
+    "nombre": "Locion",
+    "categoria": "ropa",
+    "descripcion": "Fragancias duraderas",
+    "precio": 30000,
+    "imagen": "../assets/locion.jpeg"
   }
 ]
