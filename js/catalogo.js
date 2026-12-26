@@ -1,5 +1,8 @@
+// NOVAX — Catálogo conectado a data/productos.json
 
-const WHATSAPP_NUMBER = "573146189101";
+// Reemplaza este número por el WhatsApp del vendedor, con código de país.
+// Colombia: 57 + número de celular. No incluyas +, espacios ni guiones.
+const WHATSAPP_NUMBER = "573000000000";
 
 const productGrid = document.querySelector("#product-grid");
 const categoryFilters = document.querySelector("#category-filters");
@@ -23,13 +26,32 @@ function createProductCard(product, index) {
   const card = document.createElement("article");
   card.className = "product-card reveal";
   card.style.setProperty("--delay", `${(index % 4) * 75}ms`);
+  card.tabIndex = 0;
+  card.setAttribute("role", "link");
+  card.setAttribute("aria-label", `Ver detalles de ${product.nombre}`);
+  const detailUrl = `producto.html?id=${encodeURIComponent(product.id)}`;
+  card.addEventListener("click", (event) => {
+    if (event.target.closest("a, button")) return;
+    window.open(detailUrl, "_blank", "noopener");
+  });
+  card.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      if (event.target === card) {
+        event.preventDefault();
+        window.open(detailUrl, "_blank", "noopener");
+      }
+    }
+  });
 
   const imageWrap = document.createElement("div");
   imageWrap.className = "product-image-wrap";
 
   const image = document.createElement("img");
   image.className = "product-image";
-  image.src = product.imagen;
+  const productImages = Array.isArray(product.imagenes) && product.imagenes.length
+    ? product.imagenes
+    : (product.imagen ? [product.imagen] : []);
+  image.src = productImages[0] || "";
   image.alt = product.nombre;
   image.loading = "lazy";
   image.onerror = () => {
@@ -60,6 +82,14 @@ function createProductCard(product, index) {
   price.textContent = formatCOP(product.precio);
   bottom.append(price);
 
+  const detailsLink = document.createElement("a");
+  detailsLink.className = "details-link";
+  detailsLink.href = detailUrl;
+  detailsLink.target = "_blank";
+  detailsLink.rel = "noopener noreferrer";
+  detailsLink.textContent = "Ver detalles del producto ↗";
+
+
   const whatsapp = document.createElement("a");
   whatsapp.className = "whatsapp-button";
   whatsapp.href = makeWhatsAppLink(product.nombre);
@@ -68,7 +98,7 @@ function createProductCard(product, index) {
   whatsapp.innerHTML = '<span aria-hidden="true">◉</span> Consultar por WhatsApp';
   whatsapp.setAttribute("aria-label", `Consultar por WhatsApp sobre ${product.nombre}`);
 
-  info.append(name, description, bottom, whatsapp);
+  info.append(name, description, bottom, detailsLink, whatsapp);
   card.append(imageWrap, info);
   return card;
 }
