@@ -69,7 +69,7 @@
     "categoria": "arte",
     "descripcion": "Flores para regalar a tu amorio",
     "precio": 20000,
-    "imagen": "../assets/lociones.jpeg"
+    "imagen": "assets/lociones.jpeg"
   },
   {
     "id": 10,
